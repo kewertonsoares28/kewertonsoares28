@@ -1,6 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=180&section=header&text=Kewerton%20Soares&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20|%20Transição%20de%20Carreira&descSize=20&descAlignY=62" width="100%" />
-</div>
+
+  <!-- Banner Animado do Perfil -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,30,50&height=220&section=header&text=Kewerton%20Soares&fontSize=50&fontAlignY=35&animation=twinkling&desc=Desenvolvedor%20Full%20Stack%20%7C%20UI%2FUX%20Enthusiast&descAlignY=62&descScale=18" width="100%" alt="Header Banner" />
+
+  <br/>
 
 ---
 
